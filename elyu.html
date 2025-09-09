@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Beach Escape</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background-color: #E6F0FA;
+      color: #2c3e50;
+      text-align: center;
+    }
+
+    /* Intro */
+    .intro {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(rgba(204, 231, 255, 0.7), rgba(179, 218, 255, 0.7)), 
+                  url("intro-bg.jpg") no-repeat center center/cover;
+      animation: fadeIn 2s ease;
+    }
+
+    .intro h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 5em;
+	font-weight: 700;
+      color: #1a3d66;
+      margin: 0;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .intro p {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 1.3em;
+      color: #fdfdfd;
+      margin-top: 10px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    /* Gallery */
+    .gallery {
+      padding: 50px 20px;
+      background: #f5fbff;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      justify-items: center;
+    }
+
+    /* Polaroid effect */
+    .polaroid {
+      background: white;
+      padding: 10px 10px 30px 10px;
+      border-radius: 5px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .polaroid:hover {
+      transform: rotate(-1deg) scale(1.03);
+    }
+
+    /* Portrait vs Landscape */
+    .polaroid.portrait {
+      width: 220px;
+      height: 340px;
+    }
+
+    .polaroid.landscape {
+      width: 340px;
+      height: 250px;
+    }
+
+    .polaroid img, 
+    .polaroid video {
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+      display: block;
+      flex-grow: 1;
+      object-fit: cover;
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-size: 1em;
+      font-family: 'Dancing Script', cursive;
+      color: #345b7e;
+    }
+
+    /* Message */
+    .message {
+      padding: 60px 20px;
+      background-color: #d6ecff;
+      font-size: 1.3em;
+      font-family: 'Quicksand', sans-serif;
+      color: #2b3d50;
+      line-height: 1.6em;
+      max-width: 700px;
+      margin: auto;
+      border-radius: 10px;
+    }
+
+    /* Fade in */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    audio {
+      display: none;
+    }
+
+
+  </style>
+</head>
+<body>
+
+ <div id="music-overlay">
+    <div class="overlay-text">Tap me to play 🎵</div>
+  </div>
+
+  <!-- Intro -->
+  <section class="intro">
+    <h1>Our Elyu Escape </h1>
+    <p>memories by the sea with my lizahcakes</p>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <!-- 10 Videos -->
+    <div class="polaroid"><video autoplay muted loop controls><source src="video1.mp4" type="video/mp4"></video><div class="caption">spontaneous swim</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video2.mp4" type="video/mp4"></video><div class="caption">for the sake of the slippers 💙</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video3.mp4" type="video/mp4"></video><div class="caption">phootoobooth</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video4.mp4" type="video/mp4"></video><div class="caption">appreciatin' the view</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video5.mp4" type="video/mp4"></video><div class="caption">free ride? hahaha</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video6.mp4" type="video/mp4"></video><div class="caption">Golden waves </div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video7.mp4" type="video/mp4"></video><div class="caption">morning walk 🌅</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video8.mp4" type="video/mp4"></video><div class="caption">caffeine intake! </div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video9.mp4" type="video/mp4"></video><div class="caption">after swim</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video10.mp4" type="video/mp4"></video><div class="caption">peaaaceee</div></div>
+   <div class="polaroid"><video autoplay muted loop controls><source src="video11.mp4" type="video/mp4"></video><div class="caption">dnd</div></div>
+    <div class="polaroid"><video autoplay muted loop controls><source src="video12.mp4" type="video/mp4"></video><div class="caption">who tipsy? hahhaa</div></div>
+
+    <!-- 20 Pictures -->
+    <div class="polaroid"><img src="pic1.jpg"><div class="caption">on our way to elyu</div></div>
+    <div class="polaroid"><img src="pic2.jpg"><div class="caption">arrived!</div></div>
+    <div class="polaroid"><img src="pic3.jpg"><div class="caption">famous 711! </div></div>
+    <div class="polaroid"><img src="pic4.jpg"><div class="caption">first meal at elyu</div></div>
+    <div class="polaroid"><img src="pic5.jpg"><div class="caption">free breakfast</div></div>
+    <div class="polaroid"><img src="pic6.jpg"><div class="caption">fit check! </div></div>
+    <div class="polaroid"><img src="pic7.jpg"><div class="caption">coco mama! </div></div>
+    <div class="polaroid"><img src="pic8.jpg"><div class="caption">essentials check! </div></div>
+    <div class="polaroid"><img src="pic9.jpg"><div class="caption">us and the waves</div></div>
+    <div class="polaroid"><img src="pic10.jpg"><div class="caption">after we laughed our ass off</div></div>
+    <div class="polaroid"><img src="pic11.jpg"><div class="caption">anotha fitcheck! </div></div>
+    <div class="polaroid"><img src="pic12.jpg"><div class="caption">daaaaammmnn</div></div>
+    <div class="polaroid"><img src="pic13.jpg"><div class="caption">dinner date </div></div>
+    <div class="polaroid"><img src="pic14.jpg"><div class="caption">phoootoobooth</div></div>
+    <div class="polaroid"><img src="pic15.jpg"><div class="caption">tipsy ladies</div></div>
+    <div class="polaroid"><img src="pic16.jpg"><div class="caption">fun? haha</div></div>
+    <div class="polaroid"><img src="pic17.jpg"><div class="caption">throat craving for this</div></div>
+    <div class="polaroid"><img src="pic18.jpg"><div class="caption">kiss from my darling</div></div>
+    <div class="polaroid"><img src="pic19.jpg"><div class="caption">anotha cute selfie</div></div>
+    <div class="polaroid"><img src="pic20.jpg"><div class="caption">pure joy! </div></div>
+    <div class="polaroid"><img src="pic21.jpg"><div class="caption">fav</div></div>
+    <div class="polaroid"><img src="pic22.jpg"><div class="caption">essentials check again</div></div>
+    <div class="polaroid"><img src="pic23.jpg"><div class="caption">el union stop</div></div>
+    <div class="polaroid"><img src="pic24.jpg"><div class="caption">man made forest☺️</div></div>
+    <div class="polaroid"><img src="pic25.jpg"><div class="caption">baluarte tower👑</div></div>
+    <div class="polaroid"><img src="pic26.jpg"><div class="caption">this so cutee🏃</div></div>
+    <div class="polaroid"><img src="pic27.jpg"><div class="caption">nails check</div></div>
+    <div class="polaroid"><img src="pic28.jpg"><div class="caption">aft swim!</div></div>
+    <div class="polaroid"><img src="pic29.jpg"><div class="caption">blue girlies</div></div>
+    <div class="polaroid"><img src="pic30.jpg"><div class="caption">aaahhh elyu!</div></div>
+<div class="polaroid"><img src="pic31.jpg"><div class="caption"> cuteness overload ✨</div></div>
+    <div class="polaroid"><img src="pic32.jpg"><div class="caption">a must nmirror selfie</div></div>
+    <div class="polaroid"><img src="pic33.jpg"><div class="caption">fulfilled</div></div>
+    <div class="polaroid"><img src="pic34.jpg"><div class="caption">and we keep this friendship in photograph</div></div>
+    <div class="polaroid"><img src="pic35.jpg"><div class="caption">captivated by the waves</div></div>
+<div class="polaroid"><img src="pic36.jpg"><div class="caption">we'll def come back</div></div>
+
+<audio id="background-music" src="song.mp3" loop></audio>
+
+    
+
+  </section>
+
+  <!-- Message -->
+  <section class="message">
+    This beach trip was so special, not just because of the waves, foods, 
+    or laughter — but because I got to spend it with you. 
+    Thank you for making every moment brighter and unforgettable. To more adventure with you. I loveeee youu sauur muchhh, myy lizzycakes! <3
+   </section>
+
+  <!-- Background music -->
+  <audio id="bg-music" loop>
+    <source src="song.mp3" type="audio/mp3">
+  </audio>
+
+  <style>
+    /* Overlay full screen */
+    #music-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(26, 61, 102, 0.9); /* pastel navy blue vibe */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      cursor: pointer;
+    }
+
+    .overlay-text {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.5em;
+      color: #fff;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.8; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Fade-out animation */
+    .fade-out {
+      animation: fadeOut 1s forwards;
+    }
+    @keyframes fadeOut {
+      to { opacity: 0; visibility: hidden; }
+    }
+  </style>
+
+  <script>
+    const overlay = document.getElementById("music-overlay");
+    const music = document.getElementById("bg-music");
+
+    overlay.addEventListener("click", () => {
+      music.play().then(() => {
+        overlay.classList.add("fade-out"); // smooth fade
+      }).catch(err => {
+        console.log("Autoplay blocked:", err);
+      });
+    });
+  </script>
+
+
+
+ 
+  
+</body>
+</html>
